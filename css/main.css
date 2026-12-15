@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #4a9557;
+  background: #2b3955;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2884,6 +2884,45 @@ hr {
   background: rgba(196,184,168,0.4);
   color: inherit;
 }
+@font-face {
+  font-family: 'Blog TeX';
+  src: url("../fonts/blog-tex/Regular.woff2") format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Blog TeX';
+  src: url("../fonts/blog-tex/Italic.woff2") format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Blog TeX';
+  src: url("../fonts/blog-tex/Bold.woff2") format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Blog TeX';
+  src: url("../fonts/blog-tex/BoldItalic.woff2") format('woff2');
+  font-style: italic;
+  font-weight: 700;
+  font-display: swap;
+}
+.post-body .katex,
+.post-body .katex .mainrm,
+.post-body .katex .mathrm,
+.post-body .katex .mathbf,
+.post-body .katex .mathit {
+  font-family: 'Blog TeX', KaTeX_Main, serif;
+}
+.post-body .katex .mathnormal,
+.post-body .katex .boldsymbol {
+  font-family: 'Blog TeX', KaTeX_Math, serif;
+}
 .katex,
 .katex-display,
 .MathJax,
@@ -2891,6 +2930,16 @@ hr {
 .MathJax_Preview,
 .mjx-chtml {
   color: inherit;
+}
+.post-body .katex .msupsub .sizing.reset-size6.size3,
+.post-body .katex .op-limits .sizing.reset-size6.size3 {
+  font-size: 0.6em;
+}
+@media (max-width: 767px) {
+  .post-body .katex .msupsub .sizing.reset-size6.size3,
+  .post-body .katex .op-limits .sizing.reset-size6.size3 {
+    font-size: 0.64em;
+  }
 }
 .post-block {
   animation: fadeInUp 0.5s ease both;

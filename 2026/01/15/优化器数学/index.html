@@ -30,13 +30,9 @@
 <meta property="og:description" content="训练深度学习模型时，我们每天都在用 SGD、Momentum、Adam、AdamW，但很少有人能说清它们之间的数学关系：为什么动量能加速收敛？为什么 Adam 要维护两个矩估计？偏差修正那一项到底在修什么？AdamW 与 Adam 的区别真的只是&quot;先做权重衰减&quot;吗？本文从凸优化的收敛性分析出发，建立梯度下降的理论基线，然后逐步推导动量法、Nesterov 加速、Adagrad、">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:published_time" content="2026-01-15T02:00:00.000Z">
-<meta property="article:modified_time" content="2026-08-18T13:52:20.325Z">
+<meta property="article:modified_time" content="2026-12-15T08:02:30.524Z">
 <meta property="article:author" content="Fang Tianyao">
-<meta property="article:tag" content="优化器">
-<meta property="article:tag" content="梯度下降">
-<meta property="article:tag" content="Adam">
 <meta property="article:tag" content="深度学习">
-<meta property="article:tag" content="数学推导">
 <meta name="twitter:card" content="summary">
 
 <link rel="canonical" href="https://atffang.github.io/2026/01/15/%E4%BC%98%E5%8C%96%E5%99%A8%E6%95%B0%E5%AD%A6/">
@@ -212,7 +208,7 @@
                   <i class="far fa-calendar-check"></i>
                 </span>
                 <span class="post-meta-item-text">更新于</span>
-                <time title="修改时间：2026-08-18 21:52:20" itemprop="dateModified" datetime="2026-08-18T21:52:20+08:00">2026-08-18</time>
+                <time title="修改时间：2026-12-15 16:02:30" itemprop="dateModified" datetime="2026-12-15T16:02:30+08:00">2026-12-15</time>
               </span>
             <span class="post-meta-item">
               <span class="post-meta-item-icon">
@@ -716,11 +712,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
 
       <footer class="post-footer">
           <div class="post-tags">
-              <a href="/tags/%E4%BC%98%E5%8C%96%E5%99%A8/" rel="tag"># 优化器</a>
-              <a href="/tags/%E6%A2%AF%E5%BA%A6%E4%B8%8B%E9%99%8D/" rel="tag"># 梯度下降</a>
-              <a href="/tags/Adam/" rel="tag"># Adam</a>
               <a href="/tags/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0/" rel="tag"># 深度学习</a>
-              <a href="/tags/%E6%95%B0%E5%AD%A6%E6%8E%A8%E5%AF%BC/" rel="tag"># 数学推导</a>
           </div>
 
         
@@ -823,7 +815,7 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
       <div class="site-state-item site-state-tags">
             <a href="/tags/">
           
-        <span class="site-state-item-count">223</span>
+        <span class="site-state-item-count">32</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
@@ -888,12 +880,12 @@ M834 80h400000v40h-400000z'/></svg></span></span></span><span class="vlist-s">�
     <span class="post-meta-item-icon">
       <i class="fa fa-chart-area"></i>
     </span>
-    <span title="站点总字数">925k</span>
+    <span title="站点总字数">1m</span>
     <span class="post-meta-divider">|</span>
     <span class="post-meta-item-icon">
       <i class="fa fa-coffee"></i>
     </span>
-    <span title="站点阅读时长">28:03</span>
+    <span title="站点阅读时长">31:01</span>
 </div>
 
         

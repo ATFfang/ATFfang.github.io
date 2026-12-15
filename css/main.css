@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #2b3955;
+  background: #ff62fe;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -3360,6 +3360,8 @@ html.dark .site-author-image {
   border: none;
 }
 .theme-toggle {
+  padding: 0;
+  box-sizing: content-box;
   position: fixed;
   bottom: 30px;
   right: 30px;
@@ -3379,6 +3381,9 @@ html.dark .site-author-image {
   align-items: center;
   justify-content: center;
 }
+.theme-toggle .theme-sun {
+  display: none;
+}
 .theme-toggle:hover {
   transform: scale(1.08);
   border-color: #c4704b;
@@ -3389,6 +3394,12 @@ html.dark .theme-toggle {
   border-color: #3a352f;
   color: #d8cfc4;
   box-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+html.dark .theme-toggle .theme-moon {
+  display: none;
+}
+html.dark .theme-toggle .theme-sun {
+  display: block;
 }
 html.dark .theme-toggle:hover {
   border-color: #d4885f;

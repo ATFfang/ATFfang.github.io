@@ -81,8 +81,8 @@
   </style>
 </noscript>
 
-<link rel="alternate" href="/atom.xml" title="Tianyao' s BLOG" type="application/atom+xml">
-<style>.darkmode--activated{--body-bg-color:#282828;--content-bg-color:#333;--card-bg-color:#555;--text-color:#ccc;--blockquote-color:#bbb;--link-color:#ccc;--link-hover-color:#eee;--brand-color:#ddd;--brand-hover-color:#ddd;--table-row-odd-bg-color:#282828;--table-row-hover-bg-color:#363636;--menu-item-bg-color:#555;--btn-default-bg:#222;--btn-default-color:#ccc;--btn-default-border-color:#555;--btn-default-hover-bg:#666;--btn-default-hover-color:#ccc;--btn-default-hover-border-color:#666;--highlight-background:#282b2e;--highlight-foreground:#a9b7c6;--highlight-gutter-background:#34393d;--highlight-gutter-foreground:#9ca9b6}.darkmode--activated img{opacity:.75}.darkmode--activated img:hover{opacity:.9}.darkmode--activated code{color:#69dbdc;background:0 0}button.darkmode-toggle{z-index:9999}.darkmode-ignore,img{display:flex!important}.beian img{display:inline-block!important}</style></head>
+<style>.darkmode--activated{--body-bg-color:#282828;--content-bg-color:#333;--card-bg-color:#555;--text-color:#ccc;--blockquote-color:#bbb;--link-color:#ccc;--link-hover-color:#eee;--brand-color:#ddd;--brand-hover-color:#ddd;--table-row-odd-bg-color:#282828;--table-row-hover-bg-color:#363636;--menu-item-bg-color:#555;--btn-default-bg:#222;--btn-default-color:#ccc;--btn-default-border-color:#555;--btn-default-hover-bg:#666;--btn-default-hover-color:#ccc;--btn-default-hover-border-color:#666;--highlight-background:#282b2e;--highlight-foreground:#a9b7c6;--highlight-gutter-background:#34393d;--highlight-gutter-foreground:#9ca9b6}.darkmode--activated img{opacity:.75}.darkmode--activated img:hover{opacity:.9}.darkmode--activated code{color:#69dbdc;background:0 0}button.darkmode-toggle{z-index:9999}.darkmode-ignore,img{display:flex!important}.beian img{display:inline-block!important}</style><link rel="alternate" href="/atom.xml" title="Tianyao' s BLOG" type="application/atom+xml">
+</head>
 
 <body itemscope itemtype="http://schema.org/WebPage">
   <div class="container use-motion">
@@ -575,14 +575,20 @@ document.querySelectorAll('.pdfobject-container').forEach(element => {
 </script>
 
 <!-- Dark mode toggle -->
-<div class="theme-toggle" id="theme-toggle" title="切换深色/浅色模式" role="button" aria-label="切换深色/浅色模式">
-  <span class="theme-toggle-icon">🌙</span>
-</div>
+<button type="button" class="theme-toggle" id="theme-toggle" title="切换至暗色模式" aria-label="切换至暗色模式">
+  <svg class="theme-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true">
+    <path d="M10 3.5A8.75 8.75 0 1 0 20.5 14 8.5 8.5 0 0 1 10 3.5Z"/>
+  </svg>
+  <svg class="theme-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+    <circle cx="12" cy="12" r="4.2"/>
+    <path d="M12 2v2.2M12 19.8V22M2 12h2.2M19.8 12H22M4.93 4.93l1.55 1.55M17.52 17.52l1.55 1.55M4.93 19.07l1.55-1.55M17.52 6.48l1.55-1.55"/>
+  </svg>
+</button>
 <script>
   (function() {
     var KEY = 'blog-theme';
     var root = document.documentElement;
-    var icon = document.querySelector('.theme-toggle-icon');
+    var btn = document.getElementById('theme-toggle');
 
     // 初始化：优先 localStorage，其次跟随系统偏好
     var saved = null;
@@ -592,23 +598,26 @@ document.querySelectorAll('.pdfobject-container').forEach(element => {
 
     var apply = function(dark) {
       root.classList.toggle('dark', dark);
-      if (icon) icon.textContent = dark ? '☀️' : '🌙';
+      if (btn) {
+        btn.title = dark ? '切换至亮色模式' : '切换至暗色模式';
+        btn.setAttribute('aria-label', btn.title);
+      }
     };
     apply(isDark);
 
-    var btn = document.getElementById('theme-toggle');
     if (btn) {
       btn.addEventListener('click', function() {
-        isDark = !isDark;
+        isDark = !root.classList.contains('dark');
+        saved = isDark ? 'dark' : 'light';
         apply(isDark);
-        try { localStorage.setItem(KEY, isDark ? 'dark' : 'light'); } catch (e) {}
+        try { localStorage.setItem(KEY, saved); } catch (e) {}
       });
     }
 
     // 跟随系统变化（用户未手动选择时）
     if (saved === null && window.matchMedia) {
       window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', function(e) {
-        apply(e.matches);
+        if (saved === null) apply(e.matches);
       });
     }
   })();

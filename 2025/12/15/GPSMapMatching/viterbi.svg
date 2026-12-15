@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="364" viewBox="0 0 960 364"><rect width="960" height="364" fill="#fcfbf7" rx="14"/><g font-family="system-ui,sans-serif" font-size="19" fill="#36453e" text-anchor="middle">
+<defs><marker id="g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#537353"/></marker></defs>
+<defs><marker id="b" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#b96b3e"/></marker></defs>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5 0 10z" fill="#9faaa5"/></marker></defs>
+<text x="162" y="43">t = 1</text>
+<rect x="100" y="78" width="124" height="56" rx="9" fill="#e5efdf" stroke="#537353" stroke-width="2"/><text x="162" y="113" font-size="22">0.0312</text>
+<rect x="100" y="224" width="124" height="56" rx="9" fill="#f6f5ef" stroke="#9faaa5" stroke-width="2"/><text x="162" y="259" font-size="22">2.5312</text>
+<text x="386" y="43">t = 2</text>
+<rect x="324" y="78" width="124" height="56" rx="9" fill="#e5efdf" stroke="#537353" stroke-width="2"/><text x="386" y="113" font-size="22">2.0616</text>
+<path d="M224 106h97" stroke="#537353" stroke-width="3" stroke-dasharray="none" marker-end="url(#g)"/>
+<rect x="324" y="224" width="124" height="56" rx="9" fill="#f6f5ef" stroke="#9faaa5" stroke-width="2"/><text x="386" y="259" font-size="22">2.6866</text>
+<path d="M224 252h97" stroke="#9faaa5" stroke-width="3" stroke-dasharray="none" marker-end="url(#a)"/>
+<text x="610" y="43">t = 3</text>
+<rect x="548" y="78" width="124" height="56" rx="9" fill="#e5efdf" stroke="#537353" stroke-width="2"/><text x="610" y="113" font-size="22">3.1891</text>
+<path d="M448 106h97" stroke="#537353" stroke-width="3" stroke-dasharray="none" marker-end="url(#g)"/>
+<rect x="548" y="224" width="124" height="56" rx="9" fill="#ffeddd" stroke="#b96b3e" stroke-width="2"/><text x="610" y="259" font-size="22">3.0591</text>
+<path d="M448 252h97" stroke="#9faaa5" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#a)"/>
+<text x="834" y="43">t = 4</text>
+<rect x="772" y="78" width="124" height="56" rx="9" fill="#e5efdf" stroke="#537353" stroke-width="2"/><text x="834" y="113" font-size="22">3.3241</text>
+<path d="M672 106h97" stroke="#537353" stroke-width="3" stroke-dasharray="none" marker-end="url(#g)"/>
+<rect x="772" y="224" width="124" height="56" rx="9" fill="#f6f5ef" stroke="#9faaa5" stroke-width="2"/><text x="834" y="259" font-size="22">5.0691</text>
+<path d="M672 252h97" stroke="#9faaa5" stroke-width="3" stroke-dasharray="none" marker-end="url(#a)"/>
+<path d="M427 134L566 222" stroke="#b96b3e" stroke-width="3" marker-end="url(#b)"/><text x="52" y="113">高架 U</text><text x="52" y="259">地面 L</text><text x="637" y="198" fill="#ab5e34">第三列最优</text><text x="830" y="163" fill="#537353">最终最优</text><text x="480" y="332" fill="#616e68" font-size="18">实线表示保留的前驱关系，虚线表示在同一候选处被淘汰的转移</text></g></svg>

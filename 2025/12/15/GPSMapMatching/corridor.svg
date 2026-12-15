@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="342" viewBox="0 0 940 342">
+<rect width="940" height="342" fill="#fcfbf7" rx="14"/>
+<g font-family="system-ui,sans-serif" font-size="19" fill="#37463e">
+<g stroke="#56735a" stroke-width="5" fill="none"><path d="M120 72H910M120 232H910M460 72C520 72 520 232 580 232"/></g>
+<path fill="#56735a" d="M298 63l17 9-17 9zM298 223l17 9-17 9zM746 63l17 9-17 9zM746 223l17 9-17 9zM507 151l20-7-4 21z"/>
+<text x="22" y="79">地面 L</text><text x="22" y="239">高架 U</text>
+<path stroke="#a8aca6" stroke-width="1.6" stroke-dasharray="4 5" d="M160 72V232M400 72V232M640 72V232M880 72V232"/>
+<path stroke="#cc7245" stroke-width="2.6" stroke-dasharray="8 5" fill="none" d="M160 216L400 104 640 136 880 200"/>
+<g fill="#c46639" stroke="white" stroke-width="2"><circle cx="160" cy="216" r="7"/><circle cx="400" cy="104" r="7"/><circle cx="640" cy="136" r="7"/><circle cx="880" cy="200" r="7"/></g>
+<g text-anchor="middle"><text x="160" y="45">0 s</text><text x="400" y="45">4 s</text><text x="640" y="45">8 s</text><text x="880" y="45">12 s</text>
+<text x="160" y="270">0 m</text><text x="400" y="270">40 m</text><text x="640" y="270">80 m</text><text x="880" y="270">120 m</text>
+<text x="470" y="316" font-size="17" fill="#667269">横向间距放大示意 · 两条主路均向东单行 · 匝道仅允许从 U 驶入 L</text></g>
+<g fill="#ab502e"><text x="138" y="193">z₁</text><text x="389" y="139">z₂</text><text x="652" y="121">z₃</text><text x="850" y="178">z₄</text></g>
+<text x="442" y="201">30 m</text></g></svg>

@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #6bff1a;
+  background: #d9ff33;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2409,6 +2409,10 @@ span.exturl:hover {
 .header-inner {
   padding: 24px 0;
 }
+.site-meta .logo-line-before,
+.site-meta .logo-line-after {
+  display: none;
+}
 .site-meta .site-title {
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -2420,6 +2424,13 @@ span.exturl:hover {
 }
 .site-meta .brand:hover {
   color: #80543e;
+}
+.site-author .site-author-link {
+  display: inline-block;
+  border-bottom: 0;
+}
+.header-inner #menu > .menu-item + .menu-item {
+  margin-inline-start: clamp(7.5px, 1.75vw, 22.5px);
 }
 .menu .menu-item a,
 .menu .menu-item span.exturl {
@@ -2462,6 +2473,12 @@ span.exturl:hover {
 .sidebar span.exturl:hover {
   color: #80543e;
   border-bottom-color: #80543e;
+}
+.sidebar .sidebar-panel {
+  scrollbar-width: none;
+}
+.sidebar .sidebar-panel::-webkit-scrollbar {
+  display: none;
 }
 .site-author-image {
   border: none;
@@ -3370,6 +3387,149 @@ html.dark .theme-toggle .theme-sun {
 html.dark .theme-toggle:hover {
   border-color: #e2af91;
   color: #e2af91;
+}
+.post-body .fang-profile {
+  --profile-accent: #80543e;
+  --profile-muted: #706459;
+  --profile-line: #ded5ca;
+  font-size: 16px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.post-body .fang-profile h1,
+.post-body .fang-profile h2,
+.post-body .fang-profile h3,
+.post-body .fang-profile p,
+.post-body .fang-profile img {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-shadow: none;
+}
+.post-body .fang-profile h1 {
+  margin-bottom: 0.45em;
+}
+.post-body .fang-profile .work,
+.post-body .fang-profile .experience {
+  display: grid;
+  gap: 28px;
+  align-items: start;
+}
+.post-body .fang-profile .experience {
+  grid-template-columns: 23% minmax(0, 1fr);
+}
+.post-body .fang-profile img {
+  width: 100%;
+  border-radius: 3px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+.post-body .fang-profile .bio p + p {
+  margin-top: 0.55em;
+}
+.post-body .fang-profile .contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 6px 20px;
+  margin-top: 1em;
+  font-size: 0.92em;
+}
+.post-body .fang-profile summary {
+  cursor: pointer;
+  color: var(--profile-accent);
+}
+.post-body .fang-profile details img {
+  width: 155px;
+  margin-top: 8px;
+}
+.post-body .fang-profile section {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--profile-line);
+}
+.post-body .fang-profile h1,
+.post-body .fang-profile h2 {
+  font: 700 1.1em/1.45 system-ui, sans-serif;
+  letter-spacing: 0.04em;
+  color: var(--profile-accent);
+  text-align: left;
+}
+.post-body .fang-profile h3 {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  font-size: 1.05em;
+  line-height: 1.5;
+}
+.post-body .fang-profile small {
+  white-space: nowrap;
+  font: 400 14px/1.5 system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+  color: var(--profile-muted);
+}
+.post-body .fang-profile section p {
+  margin-top: 0.35em;
+  font-size: 0.94em;
+  line-height: 1.65;
+  color: var(--profile-muted);
+}
+.post-body .fang-profile .experience p + h3 {
+  margin-top: 20px;
+}
+.post-body .fang-profile .school-name,
+.post-body .fang-profile .company-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.post-body .fang-profile .school-name img,
+.post-body .fang-profile .company-name img {
+  flex: none;
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+.post-body .fang-profile .company-name img {
+  border-radius: 5px;
+}
+.post-body .fang-profile .work,
+.post-body .fang-profile .work-text {
+  margin-top: 26px;
+}
+.post-body .fang-profile .work {
+  grid-template-columns: minmax(0, 1fr) 25%;
+}
+.post-body .fang-profile .work img + img {
+  margin-top: 10px;
+}
+.post-body .fang-profile .work .workshop-photo {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+.post-body .fang-profile .work .intercity-figure {
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: #fff;
+}
+.post-body .fang-profile b {
+  color: var(--profile-accent);
+  font-size: 0.88em;
+}
+@media (max-width: 640px) {
+  .post-body .fang-profile .work,
+  .post-body .fang-profile .experience {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .post-body .fang-profile .work img {
+    max-width: 360px;
+  }
+}
+html.dark .post-body .fang-profile {
+  --profile-accent: #d9b597;
+  --profile-muted: #bcbcbc;
+  --profile-line: #454545;
 }
 @-moz-keyframes fadeInUp {
   from {

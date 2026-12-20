@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #ba7c98;
+  background: #6bff1a;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -2488,7 +2488,7 @@ span.exturl:hover {
   border-bottom: 1px solid #e8e0d4;
 }
 .site-state-item:not(:first-child) {
-  border-left-color: #e8e0d4;
+  border-left: none;
 }
 .site-state-item-count {
   color: #2a231c;
@@ -2601,6 +2601,9 @@ span.exturl:hover {
   margin-top: 40px;
   padding-top: 20px;
   border-top: 1px solid #e8e0d4;
+}
+.posts-expand.index .post-block:not(:first-child) {
+  border-top: none;
 }
 .posts-expand .post-title {
   font-weight: 500;
@@ -3129,9 +3132,6 @@ html.dark .site-description {
 html.dark .site-state {
   border-top-color: #3c3c3c;
   border-bottom-color: #3c3c3c;
-}
-html.dark .site-state-item:not(:first-child) {
-  border-left-color: #3c3c3c;
 }
 html.dark .site-state-item-count {
   color: #e0e0e0;

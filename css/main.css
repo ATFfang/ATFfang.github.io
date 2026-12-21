@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #ff6a20;
+  background: #ff587e;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -3502,6 +3502,18 @@ html.dark .theme-toggle:hover {
 }
 .post-body .fang-profile .work img + img {
   margin-top: 10px;
+}
+.post-body .fang-profile .profile-projects .project-links {
+  font-size: 0.8em;
+  color: inherit;
+  white-space: normal;
+}
+.post-body .fang-profile .project-links > span {
+  color: var(--profile-accent);
+}
+.post-body .fang-profile .project-links a,
+.post-body .fang-profile .project-links a:hover {
+  color: inherit;
 }
 .post-body .fang-profile .profile-projects .work > div > img {
   aspect-ratio: 16/9;

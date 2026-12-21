@@ -1196,7 +1196,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #d9ff33;
+  background: #ff6a20;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
@@ -3502,6 +3502,30 @@ html.dark .theme-toggle:hover {
 }
 .post-body .fang-profile .work img + img {
   margin-top: 10px;
+}
+.post-body .fang-profile .profile-projects .work > div > img {
+  aspect-ratio: 16/9;
+  object-fit: contain;
+  background: #fff;
+}
+.post-body .fang-profile .work .gridcoder-figure {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  aspect-ratio: 16/9;
+  margin: 0;
+  padding: 4px;
+  box-sizing: border-box;
+  border-radius: 3px;
+  background: #fff;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
+.post-body .fang-profile .work .gridcoder-figure img {
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  object-fit: contain;
+  box-shadow: none;
 }
 .post-body .fang-profile .work .workshop-photo {
   aspect-ratio: 16/9;
